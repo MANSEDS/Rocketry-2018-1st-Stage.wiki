@@ -14,9 +14,14 @@ int top_value = example_stack.top(); // Top value will be 2`
 ## Member Functions
 
 constructor
+
 empty
+
 full
+
 max_size
+
 top
+
 pop
 
